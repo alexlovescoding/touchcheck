@@ -1,0 +1,296 @@
+{
+ "random": {
+  "n": 1500,
+  "fetch_failed": 0,
+  "action": {
+   "normal": 1203,
+   "no_file": 229,
+   "other_step": 39,
+   "no_step": 12,
+   "silent": 9,
+   "identity": 8
+  },
+  "state": {
+   "normal": 1184,
+   "no_file": 227,
+   "no_step": 35,
+   "identity": 21,
+   "other_step": 13,
+   "no_state": 13,
+   "silent": 7
+  },
+  "action_silent": [
+   0.74,
+   0.39,
+   1.41
+  ],
+  "judged": 1212,
+  "state_silent": [
+   0.59,
+   0.28,
+   1.21
+  ],
+  "state_judged": 1191,
+  "odd": {
+   "std_zero": 48
+  },
+  "copies": {
+   "True": 1208,
+   "None": 292
+  },
+  "vs_dataset": {
+   "match": 778,
+   "uncheckable": 650,
+   "differs": 72
+  },
+  "checkable_of_normal": [
+   850,
+   1203
+  ],
+  "differs": [
+   8.47,
+   6.78,
+   10.53
+  ],
+  "train_config": {
+   "True": 1401,
+   "False": 99
+  },
+  "dataset_pinned": {
+   "False": 1423,
+   "True": 77
+  },
+  "signature": {
+   "False": 1484,
+   "True": 16
+  },
+  "base_tag": {
+   "False": 986,
+   "True": 514
+  },
+  "types": {
+   "act": 566,
+   "smolvla": 414,
+   "pi05": 152,
+   "diffusion": 85,
+   "None": 64,
+   "pi0": 42,
+   "groot": 29,
+   "xvla": 21,
+   "multi_task_dit": 9,
+   "molmoact2": 8,
+   "wall_x": 6,
+   "dit_flow": 6,
+   "sarm": 5,
+   "vla_jepa": 5,
+   "residualact": 4,
+   "gaze_flow_matching": 4,
+   "smolvla_recap": 3,
+   "dot": 3,
+   "groot_frozen_bf16": 3,
+   "pi0fast": 2,
+   "reward_classifier": 2,
+   "dit": 2,
+   "pi052": 2,
+   "vla": 2,
+   "pi05_foveavla_subtask": 2,
+   "rabc_diffusion": 2,
+   "pi0_fast": 2,
+   "pi05_subtask": 2,
+   "rewact": 2,
+   "greenvlapolicy": 2,
+   "gr00t_n1d6": 2,
+   "gaze_act": 2,
+   "xvla_guided": 1,
+   "actvantage": 1,
+   "internvla": 1,
+   "mtdit_spatial": 1,
+   "cascaded_flow": 1,
+   "act_ttt": 1,
+   "vqvae_action_tokenizer": 1,
+   "fastwam": 1,
+   "smolvla_force_state": 1,
+   "vqbet": 1,
+   "dm05": 1,
+   "cortex_agv": 1,
+   "acm": 1,
+   "turbovla": 1,
+   "act_romoya": 1,
+   "reki": 1,
+   "ditflow": 1,
+   "advantage": 1,
+   "lingbot_vla_v2": 1,
+   "flux3": 1,
+   "flowmatching_tc": 1,
+   "concertina": 1,
+   "framepick": 1,
+   "pi05_dt": 1,
+   "evo1": 1,
+   "sana_robot": 1,
+   "diffusion_mp": 1,
+   "flower_flow": 1,
+   "uwm": 1,
+   "pi05_full": 1,
+   "demospeedup_diffusion": 1,
+   "pi05_romoya": 1,
+   "vqvfm_critic": 1,
+   "ruwm": 1,
+   "ora": 1,
+   "fineart_vla": 1,
+   "drifting": 1,
+   "eqm": 1,
+   "freq_act": 1,
+   "act_kyc": 1,
+   "visualprior_act": 1,
+   "wave0": 1,
+   "lite": 1,
+   "ebt": 1,
+   "diffusion_hier": 1
+  },
+  "silent_types": {
+   "smolvla": 5,
+   "pi0": 1,
+   "framepick": 1,
+   "sana_robot": 1,
+   "pi05": 1
+  },
+  "silent_prefixed": 4
+ },
+ "top": {
+  "n": 500,
+  "fetch_failed": 0,
+  "action": {
+   "normal": 379,
+   "no_file": 53,
+   "other_step": 25,
+   "silent": 19,
+   "identity": 15,
+   "no_step": 9
+  },
+  "state": {
+   "normal": 373,
+   "no_file": 53,
+   "no_step": 21,
+   "no_state": 20,
+   "identity": 16,
+   "other_step": 9,
+   "silent": 8
+  },
+  "action_silent": [
+   4.77,
+   3.08,
+   7.34
+  ],
+  "judged": 398,
+  "state_silent": [
+   2.1,
+   1.07,
+   4.09
+  ],
+  "state_judged": 381,
+  "odd": {
+   "std_zero": 12
+  },
+  "copies": {
+   "True": 379,
+   "None": 121
+  },
+  "vs_dataset": {
+   "uncheckable": 250,
+   "match": 236,
+   "differs": 14
+  },
+  "checkable_of_normal": [
+   250,
+   379
+  ],
+  "differs": [
+   5.6,
+   3.36,
+   9.18
+  ],
+  "train_config": {
+   "True": 389,
+   "False": 111
+  },
+  "dataset_pinned": {
+   "False": 460,
+   "True": 40
+  },
+  "signature": {
+   "False": 477,
+   "True": 23
+  },
+  "base_tag": {
+   "False": 282,
+   "True": 218
+  },
+  "types": {
+   "act": 170,
+   "smolvla": 103,
+   "pi05": 46,
+   "diffusion": 26,
+   "None": 23,
+   "groot": 21,
+   "multi_task_dit": 11,
+   "xvla": 10,
+   "pi0": 10,
+   "molmoact2": 8,
+   "g05": 4,
+   "cosmos3_edge": 3,
+   "lingbot_va": 3,
+   "vla_jepa": 3,
+   "ora": 3,
+   "dm05": 3,
+   "dynamicvla": 3,
+   "cosmos3_nano": 3,
+   "qwena1": 3,
+   "flower_flow": 3,
+   "fastwam": 2,
+   "lawam": 2,
+   "fineart_vla": 2,
+   "pi0_fast": 2,
+   "lingbot_vla_v2": 2,
+   "sagevla_a2": 2,
+   "rynnvalue": 2,
+   "sana_robot": 2,
+   "dot": 2,
+   "being_h05": 2,
+   "evo1": 1,
+   "nat_vla": 1,
+   "wall_oss_05": 1,
+   "robometer": 1,
+   "tbdvla": 1,
+   "tinyvla": 1,
+   "vla0_smol": 1,
+   "longwam": 1,
+   "pi052": 1,
+   "reward_classifier": 1,
+   "eo1": 1,
+   "pi05_drift": 1,
+   "cae_fastwam": 1,
+   "picovla_d": 1,
+   "ditflow_mt": 1,
+   "sac": 1,
+   "pi": 1,
+   "pi05_full": 1,
+   "interact": 1,
+   "greenvlapolicy": 1,
+   "act_dino": 1
+  },
+  "silent_types": {
+   "smolvla": 2,
+   "pi05": 4,
+   "pi0": 3,
+   "xvla": 3,
+   "fastwam": 1,
+   "nat_vla": 1,
+   "pi0_fast": 1,
+   "lingbot_vla_v2": 1,
+   "cae_fastwam": 1,
+   "act": 1,
+   "sana_robot": 1
+  },
+  "silent_prefixed": 2
+ }
+}

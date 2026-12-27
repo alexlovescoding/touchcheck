@@ -1,0 +1,15 @@
+2026-12-26 16:24:46 -0500
+gates frozen before stage-4 results existed (results4.json absent: yes)
+132124208af205a2ee8d7fc9a6ecc4f0f89aac316e24a5f4f9e9f140066c4d66 *TASK4.md
+
+code frozen 2026-12-26 17:32:24 -0500, after two smoke runs (16 episodes each, seeds 69xxxx, not counted), before any counted episode
+changes from smoke: end 2 s after a stop; hold position after a stop; policy/vision run one request at a time so on/off pairs match. No gate or threshold changed.
+132124208af205a2ee8d7fc9a6ecc4f0f89aac316e24a5f4f9e9f140066c4d66 *TASK4.md
+ff85913b9b0526e937e542e8e47e8d0796a5a927fe2071f8306bb3fb7341c832 *stage5/analyse5.py
+8815aa782469ac36d41035c1d20d310e68323385dfd4a72d921338a8d508deb0 *stage5/loop.py
+8e176c5da7c013afb0a6a74e0ccf5138bd9ac33dc1b0af82c88dcbd2f995cacc *stage5/plan.py
+90b28b7684c918b339d6e6362925c9543599ca53fe41f1f844a1e9c0400a1ff2 *stage5/smoke.py
+99f7a957598cb990a640e6d5dbafe262e43ebb885125442d3bd91ac2ff90dad2 *stage5/run.sh
+fdf56a3a0e5b3421e4dce241fc71e3a0ee7b65ee48e4664b1654c0b8f755278b  runs5/jobs/main.json
+2beaeaaa455972f9f07544f5f25860c6664ff66c3ea165760e1d13ce5a19410a  runs4/selection.json
+258f6c54fb6312e0992b27065988a19c8e088587f0963f4193f89f79ae63cf92  runs/frozen_detectors.json

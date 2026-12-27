@@ -1,0 +1,21 @@
+Sun Dec 27 07:27:02 EST 2026
+plan, rule, collection and analysis code frozen before any counted stage-8 episode. Developed on old episodes only (explore*.py, mock8.py); live smoke: 12 + 24 episodes, seeds 9490000+/9990000+, not counted
+8ecb336460043653edf67c0b52461f0a616758417920e4490c6eadf1b6204d9f *TASK7.md
+bf7e4a288a6be7c2c12ca3ba176141f60c248d3ec9d984415eedd84efd452337 *stage8/analyse8.py
+77fb46546b50f8e6d7cbae5c777b22267370266a365f0917bb28488367be0940 *stage8/det8.py
+d0219219768fb3dd4d580fdb620b589ab6f881abe1d2b4bbae10765a8acc7600 *stage8/explore.py
+8582c36519c3401bede9f2c0f761b157c2a5ad42d8ac03aeacfdb9c222ab5206 *stage8/explore2.py
+7ff800be4461d2a104301e13166fd2bf6ff3d36195c49677feeb98f1ce632f88 *stage8/explore3.py
+e97937a977497c3751d013b627c90f004e893616273f9703d9ff4014adb41401 *stage8/loop8.py
+8dce6ba1ade3c257f2cb16b0676b7b54ac7a4be663fc174cc7bb02e288c56d59 *stage8/mock8.py
+a037c4db6ae9765de20369afa5e9a035aaa6b30e8c207b3fb5a6ca7baa08538a *stage8/plan8.py
+ed1b6fcea9dad701c942f965047fdc7a9e358c76e7ac2115741c7bc4082c919f *stage8/run8.sh
+8815aa782469ac36d41035c1d20d310e68323385dfd4a72d921338a8d508deb0 *stage5/loop.py
+323de66ab0de8340b87cabc1f5c41e99908b91de03fa29f9d050d2c436a20929 *stage4/attack.py
+c08ff4c0799c3ed5a9fba1b543ada6a44be8a29249996db87f966b7b45a41907 *stage7/groot_model.py
+a9dea25d2ebd22a77f1e56da370386730687b4ab81a8d72d3d98ddcf96cd8501 *stage7/dit_parts.py
+gr_smoke
+jobs
+library.json
+pi_smoke
+e97503098b5edb373927489a042fbff3b157d0fc4d169cdd24402c5eed779826  runs8/library.json

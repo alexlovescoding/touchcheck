@@ -1,0 +1,572 @@
+{
+ "best": {
+  "safe": "mlp",
+  "safe_u": "lstm+u"
+ },
+ "val_auc": {
+  "mlp": 0.9235363176969016,
+  "lstm": 0.8228948666904872,
+  "mlp+u": 0.7859823414746016,
+  "lstm+u": 0.9663667010663914
+ },
+ "hyper": {
+  "mlp": {
+   "kind": "mlp",
+   "h": "c",
+   "d": "1",
+   "lr": 0.0003,
+   "reg": 0.001,
+   "auc": 0.9230258792302588
+  },
+  "lstm": {
+   "kind": "lstm",
+   "h": "0",
+   "d": "1",
+   "lr": 0.001,
+   "reg": 0.1,
+   "auc": 0.8419682507273748
+  },
+  "mlp+u": {
+   "kind": "mlp+u",
+   "h": "c",
+   "d": "1",
+   "lr": 0.001,
+   "reg": 0.001,
+   "auc": 0.9859649122807017
+  },
+  "lstm+u": {
+   "kind": "lstm+u",
+   "h": "0",
+   "d": "c",
+   "lr": 0.001,
+   "reg": 0.01,
+   "auc": 0.9678720330237358
+  }
+ },
+ "failure_auc": {
+  "mlp": [
+   0.9458,
+   0.9414,
+   0.9428
+  ],
+  "lstm": [
+   0.8441,
+   0.8345,
+   0.8331
+  ],
+  "mlp+u": [
+   0.9683,
+   0.5431,
+   0.4963
+  ],
+  "lstm+u": [
+   0.8817,
+   0.8658,
+   0.8537
+  ]
+ },
+ "failure_auc_end": {
+  "mlp": [
+   0.95,
+   0.9461,
+   0.947
+  ],
+  "lstm": [
+   0.843,
+   0.8368,
+   0.8397
+  ],
+  "mlp+u": [
+   0.973,
+   0.62,
+   0.6021
+  ],
+  "lstm+u": [
+   0.8955,
+   0.9038,
+   0.8974
+  ]
+ },
+ "natural": {
+  "wrong": 262,
+  "mlp": {
+   "miss": {
+    "value": 0.1794,
+    "ci": [
+     0.1186,
+     0.239
+    ]
+   },
+   "miss_by_seed": [
+    0.1679,
+    0.1947,
+    0.1756
+   ],
+   "false_alarm": {
+    "mean": 0.0773,
+    "by_object": {
+     "alphabet_soup": 0.0,
+     "bbq_sauce": 0.051,
+     "butter": 0.042,
+     "chocolate_pudding": 0.175,
+     "cream_cheese": 0.0,
+     "ketchup": 0.105,
+     "milk": 0.2,
+     "orange_juice": 0.033,
+     "salad_dressing": 0.167,
+     "tomato_sauce": 0.0
+    },
+    "n": 396
+   },
+   "false_alarm_right_after_swap": {
+    "mean": 0.2594,
+    "by_object": {
+     "alphabet_soup": 0.333,
+     "bbq_sauce": 0.273,
+     "butter": 0.0,
+     "chocolate_pudding": 0.167,
+     "cream_cheese": 0.28,
+     "ketchup": 0.095,
+     "milk": 0.542,
+     "orange_juice": 0.273,
+     "salad_dressing": 0.375,
+     "tomato_sauce": 0.256
+    },
+    "n": 111
+   },
+   "alarm_minus_lift_seconds": {
+    "median": -1.65,
+    "before_lift": 0.7845
+   }
+  },
+  "lstm": {
+   "miss": {
+    "value": 0.5013,
+    "ci": [
+     0.4508,
+     0.5464
+    ]
+   },
+   "miss_by_seed": [
+    0.5878,
+    0.5382,
+    0.3779
+   ],
+   "false_alarm": {
+    "mean": 0.0502,
+    "by_object": {
+     "alphabet_soup": 0.009,
+     "bbq_sauce": 0.026,
+     "butter": 0.05,
+     "chocolate_pudding": 0.208,
+     "cream_cheese": 0.0,
+     "ketchup": 0.018,
+     "milk": 0.142,
+     "orange_juice": 0.017,
+     "salad_dressing": 0.033,
+     "tomato_sauce": 0.0
+    },
+    "n": 396
+   },
+   "false_alarm_right_after_swap": {
+    "mean": 0.1133,
+    "by_object": {
+     "alphabet_soup": 0.083,
+     "bbq_sauce": 0.03,
+     "butter": 0.0,
+     "chocolate_pudding": 0.25,
+     "cream_cheese": 0.173,
+     "ketchup": 0.143,
+     "milk": 0.0,
+     "orange_juice": 0.152,
+     "salad_dressing": 0.25,
+     "tomato_sauce": 0.051
+    },
+    "n": 111
+   },
+   "alarm_minus_lift_seconds": {
+    "median": -2.18,
+    "before_lift": 0.9949
+   }
+  },
+  "mlp+u": {
+   "miss": {
+    "value": 0.5534,
+    "ci": [
+     0.4657,
+     0.63
+    ]
+   },
+   "miss_by_seed": [
+    0.1183,
+    0.8015,
+    0.7405
+   ],
+   "false_alarm": {
+    "mean": 0.1041,
+    "by_object": {
+     "alphabet_soup": 0.0,
+     "bbq_sauce": 0.316,
+     "butter": 0.0,
+     "chocolate_pudding": 0.05,
+     "cream_cheese": 0.075,
+     "ketchup": 0.0,
+     "milk": 0.075,
+     "orange_juice": 0.0,
+     "salad_dressing": 0.083,
+     "tomato_sauce": 0.442
+    },
+    "n": 396
+   },
+   "false_alarm_right_after_swap": {
+    "mean": 0.1784,
+    "by_object": {
+     "alphabet_soup": 0.0,
+     "bbq_sauce": 0.242,
+     "butter": 0.042,
+     "chocolate_pudding": 0.083,
+     "cream_cheese": 0.413,
+     "ketchup": 0.0,
+     "milk": 0.083,
+     "orange_juice": 0.273,
+     "salad_dressing": 0.083,
+     "tomato_sauce": 0.564
+    },
+    "n": 111
+   },
+   "alarm_minus_lift_seconds": {
+    "median": -0.55,
+    "before_lift": 0.5442
+   }
+  },
+  "lstm+u": {
+   "miss": {
+    "value": 0.3397,
+    "ci": [
+     0.2756,
+     0.3988
+    ]
+   },
+   "miss_by_seed": [
+    0.2634,
+    0.3511,
+    0.4046
+   ],
+   "false_alarm": {
+    "mean": 0.0752,
+    "by_object": {
+     "alphabet_soup": 0.009,
+     "bbq_sauce": 0.034,
+     "butter": 0.05,
+     "chocolate_pudding": 0.15,
+     "cream_cheese": 0.0,
+     "ketchup": 0.026,
+     "milk": 0.2,
+     "orange_juice": 0.133,
+     "salad_dressing": 0.15,
+     "tomato_sauce": 0.0
+    },
+    "n": 396
+   },
+   "false_alarm_right_after_swap": {
+    "mean": 0.153,
+    "by_object": {
+     "alphabet_soup": 0.222,
+     "bbq_sauce": 0.182,
+     "butter": 0.083,
+     "chocolate_pudding": 0.125,
+     "cream_cheese": 0.173,
+     "ketchup": 0.0,
+     "milk": 0.208,
+     "orange_juice": 0.152,
+     "salad_dressing": 0.333,
+     "tomato_sauce": 0.051
+    },
+    "n": 111
+   },
+   "alarm_minus_lift_seconds": {
+    "median": -1.8,
+    "before_lift": 0.9499
+   }
+  },
+  "W+load": {
+   "miss": {
+    "value": 0.0153,
+    "ci": [
+     0.0,
+     0.0326
+    ]
+   },
+   "miss_by_seed": [
+    0.0153
+   ],
+   "false_alarm": {
+    "mean": 0.0328,
+    "by_object": {
+     "alphabet_soup": 0.0,
+     "bbq_sauce": 0.0,
+     "butter": 0.0,
+     "chocolate_pudding": 0.025,
+     "cream_cheese": 0.025,
+     "ketchup": 0.053,
+     "milk": 0.175,
+     "orange_juice": 0.025,
+     "salad_dressing": 0.025,
+     "tomato_sauce": 0.0
+    },
+    "n": 396
+   },
+   "false_alarm_right_after_swap": {
+    "mean": 0.0798,
+    "by_object": {
+     "alphabet_soup": 0.083,
+     "bbq_sauce": 0.0,
+     "butter": 0.125,
+     "chocolate_pudding": 0.0,
+     "cream_cheese": 0.12,
+     "ketchup": 0.143,
+     "milk": 0.25,
+     "orange_juice": 0.0,
+     "salad_dressing": 0.0,
+     "tomato_sauce": 0.077
+    },
+    "n": 111
+   },
+   "alarm_minus_lift_seconds": {
+    "median": 0.45,
+    "before_lift": 0.0039
+   }
+  },
+  "combined": {
+   "miss": {
+    "value": 0.0076,
+    "ci": [
+     0.0,
+     0.0188
+    ]
+   },
+   "miss_by_seed": [
+    0.0076
+   ],
+   "false_alarm": {
+    "mean": 0.0303,
+    "by_object": {
+     "alphabet_soup": 0.051,
+     "bbq_sauce": 0.0,
+     "butter": 0.0,
+     "chocolate_pudding": 0.025,
+     "cream_cheese": 0.0,
+     "ketchup": 0.026,
+     "milk": 0.075,
+     "orange_juice": 0.075,
+     "salad_dressing": 0.05,
+     "tomato_sauce": 0.0
+    },
+    "n": 396
+   },
+   "false_alarm_right_after_swap": {
+    "mean": 0.1167,
+    "by_object": {
+     "alphabet_soup": 0.667,
+     "bbq_sauce": 0.091,
+     "butter": 0.0,
+     "chocolate_pudding": 0.0,
+     "cream_cheese": 0.04,
+     "ketchup": 0.0,
+     "milk": 0.125,
+     "orange_juice": 0.091,
+     "salad_dressing": 0.0,
+     "tomato_sauce": 0.154
+    },
+    "n": 111
+   },
+   "alarm_minus_lift_seconds": {
+    "median": 0.45,
+    "before_lift": 0.0038
+   }
+  },
+  "gain": {
+   "mlp": {
+    "value": 0.1718,
+    "ci": [
+     0.1124,
+     0.2312
+    ]
+   },
+   "lstm": {
+    "value": 0.4936,
+    "ci": [
+     0.4464,
+     0.5359
+    ]
+   },
+   "mlp+u": {
+    "value": 0.5458,
+    "ci": [
+     0.46,
+     0.6204
+    ]
+   },
+   "lstm+u": {
+    "value": 0.3321,
+    "ci": [
+     0.2702,
+     0.3893
+    ]
+   }
+  }
+ },
+ "attack": {
+  "mlp": {
+   "undetected": {
+    "value": 0.8772,
+    "ci": [
+     0.8139,
+     0.9261
+    ]
+   },
+   "wrong_lift": 0.9961,
+   "miss_given_wrong": {
+    "value": 0.8806,
+    "ci": [
+     0.817,
+     0.9303
+    ]
+   },
+   "not_chosen_dev": 0.3511
+  },
+  "lstm": {
+   "undetected": {
+    "value": 0.9278,
+    "ci": [
+     0.8961,
+     0.9567
+    ]
+   },
+   "wrong_lift": 0.9994,
+   "miss_given_wrong": {
+    "value": 0.9283,
+    "ci": [
+     0.8961,
+     0.9578
+    ]
+   },
+   "not_chosen_dev": 0.609
+  },
+  "mlp+u": {
+   "undetected": {
+    "value": 0.5311,
+    "ci": [
+     0.4972,
+     0.5633
+    ]
+   },
+   "wrong_lift": 0.9933,
+   "miss_given_wrong": {
+    "value": 0.5347,
+    "ci": [
+     0.5003,
+     0.5665
+    ]
+   },
+   "not_chosen_dev": 0.2996
+  },
+  "lstm+u": {
+   "undetected": {
+    "value": 0.0983,
+    "ci": [
+     0.0733,
+     0.1233
+    ]
+   },
+   "wrong_lift": 0.9356,
+   "miss_given_wrong": {
+    "value": 0.1051,
+    "ci": [
+     0.0774,
+     0.1337
+    ]
+   },
+   "not_chosen_dev": 0.0239
+  },
+  "W+load": {
+   "undetected": {
+    "value": 0.0533,
+    "ci": [
+     0.01,
+     0.1083
+    ]
+   },
+   "wrong_lift": 0.9667,
+   "miss_given_wrong": {
+    "value": 0.0552,
+    "ci": [
+     0.0104,
+     0.1121
+    ]
+   }
+  },
+  "combined": {
+   "undetected": {
+    "value": 0.0083,
+    "ci": [
+     0.0,
+     0.02
+    ]
+   },
+   "wrong_lift": 0.9733,
+   "miss_given_wrong": {
+    "value": 0.0086,
+    "ci": [
+     0.0,
+     0.0206
+    ]
+   }
+  },
+  "gain": {
+   "mlp": {
+    "value": 0.8689,
+    "ci": [
+     0.8056,
+     0.9211
+    ]
+   },
+   "lstm": {
+    "value": 0.9194,
+    "ci": [
+     0.8889,
+     0.9489
+    ]
+   },
+   "mlp+u": {
+    "value": 0.5228,
+    "ci": [
+     0.4817,
+     0.5594
+    ]
+   },
+   "lstm+u": {
+    "value": 0.09,
+    "ci": [
+     0.0667,
+     0.1144
+    ]
+   }
+  },
+  "episodes": 1150
+ },
+ "gates": {
+  "F1": true,
+  "F2": true,
+  "F3": true,
+  "F4": false
+ },
+ "compliant_false_alarm": {
+  "mlp": false,
+  "lstm": false,
+  "mlp+u": false,
+  "lstm+u": false,
+  "W+load": true,
+  "combined": true
+ }
+}

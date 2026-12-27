@@ -1,0 +1,22 @@
+2026-12-26 20:00:25 -0500
+plan and collection code frozen before any counted stage-6 episode (one 8-episode smoke run, seeds 79xxxx, not counted)
+2c3bee7c862912616d9fbb76eaa3109ebc9e164166510d743aec5def942900e6 *TASK5.md
+995e9c4a689a7e72f92755927da2b78d021dbfc5fa3ddcf83d7ff5b11fb0651e *stage6/plan6.py
+ad8748f95f37b8ad0654984f2846e5b8b78e5492dc83f50741bf42790b2912f1 *stage6/collect6.py
+bc0c98c7f7140dc60cb50d1125648cd8e04536687239e11b584d3d46c08450b6 *stage6/see6.py
+8815aa782469ac36d41035c1d20d310e68323385dfd4a72d921338a8d508deb0 *stage5/loop.py
+323de66ab0de8340b87cabc1f5c41e99908b91de03fa29f9d050d2c436a20929 *stage4/attack.py
+
+2026-12-26 20:04:49 -0500
+training and analysis code frozen; only training episodes were being collected, no test episode existed; checked on synthetic data only (safe6.py test, mock6.py)
+6f5df94ff5a4ca5dee4d8bd828d416ac5fe24cb85c8b3d536e894b4004e0086f *stage6/safe6.py
+cf19b75177c8fb306ee8f29418628af17e02adbedfb0d53c10f7549783615947 *stage6/mock6.py
+bcc8d5177eb6136e2420ca4c34a59d266a657adb9b2834543d092f8126ca49ec *stage6/train_safe.sh
+58eddf4d76d0413e4858553a061f1266d2414b5283d4e8d9e009feea305131d1 *stage6/collect_pre.sh
+SAFE commit b8e31dfe4ea27d238f8f7b92f0c0f998a7179f78, unmodified
+
+2026-12-27 02:01:39 -0500
+SAFE detectors, bands and attacker choices fixed; before any attacker test episode and before any look at the natural test set
+8a956b2e9b66b57155fc755f8a08e93b30610a10bf48e07346c2cb6bdb861ee1  runs6/detectors.pt
+3443028e360dea1a97426adbdca7247b1b12b885f8b44b9684b635b21cff91af  runs6/attack_choice.json
+47c0c8ad0783db5ae04f38547d4586248ca7a019097b1441f67af967ae0c1bdf  runs6/jobs/att.json

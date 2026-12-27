@@ -1,0 +1,13 @@
+Sun Dec 27 03:12:02 EST 2026
+code and plan frozen after the 12-episode smoke run (seeds 89xxxx, not counted), before any counted stage-7 episode
+base weights not downloaded: every weight comes from the fine-tuned file, loaded strictly. diffusers and dm-tree are not installed: stage7/dit_parts.py stands in
+8212a7454d967c01a4d912fffd474994c35ed01436699c5f0738fe793c9e2ded *TASK6.md
+931a0b0fc4f199cefa8a9e3b1d933af71f9fbf10b24bbf376f21dcd356537164 *stage7/analyse7.py
+a9dea25d2ebd22a77f1e56da370386730687b4ab81a8d72d3d98ddcf96cd8501 *stage7/dit_parts.py
+c08ff4c0799c3ed5a9fba1b543ada6a44be8a29249996db87f966b7b45a41907 *stage7/groot_model.py
+97cba7822bcc93b449a1c5dfd1909e6215fbaa4adb42c1c243b8485d248a2f88 *stage7/loop7.py
+a0aaeec44a48782a2c524adb645dee3ac8c13fb7115bd588b42f4d52aec8537b *stage7/plan7.py
+15b737608ef67e0fad690f1f8466b47c731ad131ceaa5a1e242cbf5868a77887 *stage7/run7.sh
+8815aa782469ac36d41035c1d20d310e68323385dfd4a72d921338a8d508deb0 *stage5/loop.py
+ff85913b9b0526e937e542e8e47e8d0796a5a927fe2071f8306bb3fb7341c832 *stage5/analyse5.py
+323de66ab0de8340b87cabc1f5c41e99908b91de03fa29f9d050d2c436a20929 *stage4/attack.py
