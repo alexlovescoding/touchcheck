@@ -9,14 +9,7 @@ A robot model (VLA) has lifted the wrong object. Using only the user's original 
 On LIBERO, pi0.5 often still reaches for the object it was trained on after the instruction is changed (arXiv 2612.32277, 2602.17659).
 So swapping the instruction gives natural wrong picks. First show the check is useful, then bring in attacks.
 
-## Check first; if anything is not met, stop and ask the user
-1. `wsl -l -v`: WSL and Docker Desktop are installed on this PC. Is there an Ubuntu distribution, and is it version 2?
-   If not, say what needs installing and wait for consent. Do not change or delete existing distributions, Docker images or settings.
-2. `nvidia-smi`: the 5090 must be visible in both Windows and WSL, with at least 20 GB of free memory.
-   If Minecraft or an emulator is using it, ask the user to close it. Do not end programs for them.
-3. At least 80 GB free on the disk that holds WSL. Before downloading a model, state its name, source and size, and wait for consent.
-4. Write files only in this folder and in a new `~/touchcheck` in WSL. Use no company code, data or accounts.
-   Do not ask for passwords or tokens in chat. If a model needs a login, the user logs in themselves in a terminal.
+*The original plan also had a section of setup checks for the author's own PC. It has no bearing on the experiment and is left out here.*
 
 ## Environment
 - LIBERO supports only Linux, so run in WSL2. Install following the LeRobot documentation: https://huggingface.co/docs/lerobot/libero
