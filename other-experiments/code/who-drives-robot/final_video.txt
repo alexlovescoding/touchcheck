@@ -1,0 +1,19 @@
+accounts 90 segments 1318 per class 659 Counter({np.str_('human'): 659, np.str_('act'): 488, np.str_('smolvla'): 96, np.str_('pi0'): 45, np.str_('diffusion'): 20, np.str_('groot'): 10}) cams [('front', 454), ('laptop', 348), ('top', 100), ('side', 56), ('camera1', 52), ('base', 36)]
+V1 video, unseen accounts                  AUC 0.764 [0.705,0.806] median per-owner 0.891, owners<0.6: 21%
+V3 phone-style video, unseen accounts      AUC 0.762 [0.711,0.807] median per-owner 0.818, owners<0.6: 19%
+V4 shortcut control (first frame + file)   AUC 0.508 [0.468,0.543] median per-owner 0.514, owners<0.6: 63%
+ceiling: joint records, same segments      AUC 0.928 [0.908,0.946] median per-owner 1.000, owners<0.6: 1%
+V2 hold out act (69 accounts)              AUC 0.679 [0.628,0.726] median per-owner 0.719, owners<0.6: 36%
+V2 hold out smolvla (15 accounts)          AUC 0.853 [0.729,0.950] median per-owner 0.980, owners<0.6: 13%
+V2 hold out pi0 (7 accounts)               AUC 0.694 [0.439,0.956] median per-owner 0.797, owners<0.6: 14%
+V2 diffusion too few accounts 4
+V2 groot too few accounts 2
+V2-phone hold out act (69 accounts)        AUC 0.715 [0.672,0.763] median per-owner 0.730, owners<0.6: 32%
+V2-phone hold out smolvla (15 accounts)    AUC 0.858 [0.796,0.926] median per-owner 0.944, owners<0.6: 13%
+V2-phone hold out pi0 (7 accounts)         AUC 0.548 [0.285,0.890] median per-owner 0.750, owners<0.6: 29%
+V2-phone diffusion too few accounts 4
+V2-phone groot too few accounts 2
+single: jerk of motion                     AUC 0.544 [0.483,0.601] median per-owner 0.625, owners<0.6: 48%
+single: frozen frames                      AUC 0.608 [0.572,0.646] median per-owner 0.688, owners<0.6: 40%
+video AI caught at 5% false alarms 0.267
+phone AI caught at 5% false alarms 0.162

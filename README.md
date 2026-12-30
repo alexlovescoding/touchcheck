@@ -38,11 +38,15 @@ The stage 8 check was redesigned after seeing the earlier failures, so discount 
 3. Asking whether the picture looks right is not enough. A different kind of signal, here weight, works better.
 4. Look at false stops and misses together. Either number alone misleads.
 
+## Other experiments
+After TouchCheck we ran five smaller tests on other questions, such as telling a human-driven robot from an AI-driven one. Most missed their lines. They are in [other-experiments](other-experiments/README.md).
+
 ## What is here
 - `plans/`: the plan and pass lines written before each stage. `TASKn` belongs to stage n+1. Stage 2 has no separate plan file; its pass lines are in its report.
 - `reports/`, `results/`: reports and numbers. In `results9.json`, `signature` is counted by file name; everything it found is a hash list or manifest, not a real signature.
 - `code/`: the code. `FROZEN*.txt` holds the file hashes taken when each stage was locked.
 - `media/`: the simulated demo.
+- `other-experiments/`: later tests that are not part of TouchCheck.
 
 The reports and plans were translated from Chinese; the originals are not published here. Local paths in a few scripts were replaced with `/path/to/touchcheck`, and the Chinese text in two scripts was translated. The hashes in `FROZEN*.txt` refer to the original files, so they do not match the changed ones.
 

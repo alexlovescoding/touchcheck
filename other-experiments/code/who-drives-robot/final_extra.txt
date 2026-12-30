@@ -1,0 +1,14 @@
+episodes 4439 owners 134 Counter({'human': 2956, 'act': 911, 'smolvla': 337, 'pi0': 151, 'diffusion': 46, 'groot': 38}) fps [(30, 4201), (20, 96), (25, 50), (5, 43)]
+dups dropped 82 segments 6258 owners 117 Counter({np.str_('human'): 3129, np.str_('act'): 2086, np.str_('smolvla'): 656, np.str_('pi0'): 248, np.str_('groot'): 82, np.str_('diffusion'): 57})
+X1 AI motion smoothed 5Hz (test only)      AUC 0.660 [0.611,0.703] median per-owner 0.743, owners<0.6: 30%
+X1 AI motion smoothed 3Hz (test only)      AUC 0.516 [0.452,0.579] median per-owner 0.571, owners<0.6: 54%
+X1 AI motion smoothed 2Hz (test only)      AUC 0.591 [0.526,0.657] median per-owner 0.696, owners<0.6: 43%
+X2 human + fake stalls 2 frames (test only) AUC 0.870 [0.840,0.900] median per-owner 0.953, owners<0.6: 3%
+X2 human + fake stalls 4 frames (test only) AUC 0.677 [0.633,0.727] median per-owner 0.730, owners<0.6: 25%
+X3 aware detector, clean                   AUC 0.932 [0.915,0.948] median per-owner 0.988, owners<0.6: 1%
+X3 aware, AI smoothed 3Hz                  AUC 0.999 [0.999,1.000] median per-owner 1.000, owners<0.6: 0%
+X3 aware, human+stalls                     AUC 0.965 [0.955,0.975] median per-owner 0.995, owners<0.6: 1%
+X4 smoothest quarter of AI                 AUC 0.828 [0.783,0.878] median per-owner 0.960, owners<0.6: 5%
+X4 smoothest half of AI                    AUC 0.892 [0.856,0.920] median per-owner 0.989, owners<0.6: 2%
+at 5% false alarms on humans, AI caught 0.7462448066474913
+at 5% of AI wrongly called human, humans caught 0.6583573026526046
